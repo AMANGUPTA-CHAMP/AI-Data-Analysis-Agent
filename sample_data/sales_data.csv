@@ -1,0 +1,601 @@
+date,region,category,product,units_sold,unit_price,revenue,cost
+2025-01-01,East,Books,Textbook,7,249.86,1749.02,724.91
+2025-01-02,North,Sports,Yoga Mat,13,92.51,1202.63,742.97
+2025-01-03,North,Electronics,Tablet,7,83.5,584.5,318.41
+2025-01-03,North,Sports,Running Shoes,22,235.12,5172.64,2350.21
+2025-01-04,South,Clothing,T-Shirt,8,229.26,1834.08,798.42
+2025-01-05,North,Books,Cookbook,21,246.61,5178.81,3242.0
+2025-01-05,East,Clothing,T-Shirt,17,137.83,2343.11,1203.53
+2025-01-06,South,Sports,Running Shoes,11,206.65,2273.15,1399.21
+2025-01-07,East,Home & Kitchen,Vacuum,2,217.87,435.74,220.59
+2025-01-07,West,Books,Textbook,9,237.09,2133.81,1071.02
+2025-01-08,North,Home & Kitchen,Cookware Set,12,35.71,428.52,220.75
+2025-01-10,North,Clothing,Shoes,16,41.6,665.6,266.78
+2025-01-10,South,Clothing,Shoes,11,167.56,1843.16,1232.22
+2025-01-10,North,Home & Kitchen,Vacuum,16,98.81,1580.96,887.88
+2025-01-11,South,Clothing,Shoes,3,237.24,711.72,317.43
+2025-01-12,North,Sports,Running Shoes,16,232.38,3718.08,1748.96
+2025-01-14,North,Clothing,T-Shirt,11,60.76,668.36,396.68
+2025-01-14,North,Books,Biography,15,244.1,3661.5,2168.68
+2025-01-15,West,Electronics,Smartphone,10,59.17,591.7,294.81
+2025-01-16,North,Clothing,Shoes,3,13.9,41.7,27.56
+2025-01-16,South,Electronics,Smartphone,8,43.14,345.12,211.57
+2025-01-16,East,Electronics,Smartphone,5,37.17,185.85,115.1
+2025-01-16,North,Electronics,Tablet,17,149.04,2533.68,1770.11
+2025-01-17,East,Home & Kitchen,Cookware Set,9,124.98,1124.82,741.33
+2025-01-19,East,Home & Kitchen,Blender,11,36.75,404.25,175.95
+2025-01-20,South,Books,Fiction Novel,10,84.51,845.1,466.64
+2025-01-20,South,Electronics,Laptop,12,249.11,2989.32,2000.55
+2025-01-20,West,Clothing,T-Shirt,39,103.71,4044.69,2353.43
+2025-01-21,South,Home & Kitchen,Blender,8,115.98,927.84,595.44
+2025-01-21,West,Home & Kitchen,Vacuum,5,249.93,1249.65,556.29
+2025-01-22,North,Sports,Dumbbells,9,88.34,795.06,429.02
+2025-01-23,North,Clothing,Jeans,19,82.09,1559.71,880.83
+2025-01-23,North,Books,Fiction Novel,7,57.62,403.34,191.76
+2025-01-24,West,Clothing,Shoes,11,219.96,2419.56,1359.14
+2025-01-25,South,Electronics,Laptop,6,231.31,1387.86,757.94
+2025-01-25,East,Sports,Yoga Mat,12,241.73,2900.76,1536.68
+2025-01-26,North,Clothing,Shoes,21,93.53,1964.13,925.23
+2025-01-26,West,Electronics,Tablet,13,52.65,684.45,316.77
+2025-01-28,South,Books,Biography,12,118.26,1419.12,856.35
+2025-01-28,East,Home & Kitchen,Cookware Set,5,240.29,1201.45,702.72
+2025-01-28,West,Sports,Yoga Mat,10,73.09,730.9,381.6
+2025-01-28,East,Sports,Dumbbells,12,10.83,129.96,68.44
+2025-01-29,East,Home & Kitchen,Vacuum,7,145.82,1020.74,674.22
+2025-01-29,West,Clothing,Jeans,9,157.15,1414.35,670.24
+2025-01-29,North,Sports,Bicycle,11,126.19,1388.09,617.98
+2025-02-04,South,Clothing,Jacket,17,119.74,2035.58,1107.91
+2025-02-05,North,Sports,Dumbbells,6,227.31,1363.86,647.65
+2025-02-06,North,Electronics,Laptop,41,91.54,3753.14,2072.57
+2025-02-07,West,Home & Kitchen,Blender,11,34.49,379.39,253.56
+2025-02-08,North,Books,Cookbook,13,242.41,3151.33,1910.99
+2025-02-08,North,Books,Biography,11,26.67,293.37,197.54
+2025-02-08,East,Clothing,Shoes,11,191.11,2102.21,1004.03
+2025-02-08,East,Home & Kitchen,Cookware Set,16,150.84,2413.44,1226.73
+2025-02-09,South,Home & Kitchen,Blender,15,167.35,2510.25,1644.65
+2025-02-09,South,Clothing,T-Shirt,17,26.31,447.27,227.42
+2025-02-10,East,Books,Textbook,9,110.08,990.72,518.45
+2025-02-10,West,Electronics,Tablet,18,31.09,559.62,286.1
+2025-02-10,West,Home & Kitchen,Lamp,15,58.11,871.65,367.27
+2025-02-10,East,Clothing,Shoes,4,193.75,775.0,406.84
+2025-02-10,North,Books,Fiction Novel,26,110.46,2871.96,1489.01
+2025-02-10,South,Sports,Yoga Mat,17,151.49,2575.33,1156.47
+2025-02-11,South,Books,Biography,3,130.8,392.4,236.7
+2025-02-12,West,Home & Kitchen,Vacuum,2,104.87,209.74,127.79
+2025-02-13,East,Home & Kitchen,Vacuum,12,93.83,1125.96,636.39
+2025-02-13,East,Home & Kitchen,Blender,19,237.96,4521.24,2413.45
+2025-02-13,East,Home & Kitchen,Cookware Set,17,89.31,1518.27,819.42
+2025-02-13,North,Home & Kitchen,Blender,13,144.74,1881.62,1141.51
+2025-02-14,South,Sports,Bicycle,13,84.61,1099.93,534.25
+2025-02-14,East,Clothing,Jeans,4,99.12,396.48,186.19
+2025-02-14,North,Books,Cookbook,6,199.04,1194.24,584.03
+2025-02-15,East,Books,Cookbook,5,217.59,1087.95,449.94
+2025-02-16,South,Sports,Bicycle,16,44.2,707.2,363.65
+2025-02-16,East,Sports,Running Shoes,5,132.94,664.7,330.28
+2025-02-16,North,Sports,Yoga Mat,6,122.58,735.48,332.41
+2025-02-16,East,Books,Biography,10,132.67,1326.7,766.91
+2025-02-17,North,Books,Textbook,11,131.97,1451.67,630.44
+2025-02-17,South,Sports,Bicycle,15,164.89,2473.35,1044.33
+2025-02-18,West,Sports,Dumbbells,19,38.31,727.89,394.74
+2025-02-18,West,Electronics,Tablet,11,238.85,2627.35,1772.04
+2025-02-18,South,Clothing,T-Shirt,17,99.74,1695.58,849.83
+2025-02-18,North,Sports,Bicycle,16,24.08,385.28,242.71
+2025-02-18,East,Electronics,Tablet,11,225.33,2478.63,1143.99
+2025-02-19,North,Home & Kitchen,Lamp,13,75.3,978.9,455.27
+2025-02-19,North,Books,Fiction Novel,7,186.49,1305.43,727.87
+2025-02-20,West,Sports,Running Shoes,20,117.02,2340.4,945.47
+2025-02-20,North,Electronics,Headphones,14,37.72,528.08,248.61
+2025-02-22,East,Electronics,Laptop,10,223.06,2230.6,1228.89
+2025-02-22,West,Sports,Yoga Mat,17,182.4,3100.8,1613.76
+2025-02-23,East,Books,Textbook,10,126.45,1264.5,879.71
+2025-02-24,East,Books,Biography,4,244.91,979.64,569.22
+2025-02-25,South,Clothing,Jeans,25,91.51,2287.75,935.76
+2025-02-26,North,Sports,Yoga Mat,7,124.4,870.8,516.12
+2025-02-27,East,Clothing,Jacket,4,95.83,383.32,267.8
+2025-02-27,East,Home & Kitchen,Lamp,10,128.86,1288.6,722.27
+2025-02-27,South,Home & Kitchen,Lamp,10,246.44,2464.4,1108.5
+2025-02-28,South,Home & Kitchen,Lamp,6,128.34,770.04,386.51
+2025-02-28,West,Home & Kitchen,Blender,12,67.68,812.16,442.81
+2025-02-28,East,Home & Kitchen,Blender,8,135.63,1085.04,668.17
+2025-02-28,West,Electronics,Laptop,9,176.79,1591.11,961.1
+2025-03-02,South,Books,Cookbook,10,74.48,744.8,478.23
+2025-03-02,South,Home & Kitchen,Vacuum,8,15.7,125.6,70.92
+2025-03-02,South,Clothing,Jacket,8,80.29,642.32,438.19
+2025-03-03,North,Home & Kitchen,Blender,6,61.7,370.2,227.45
+2025-03-03,South,Sports,Dumbbells,26,150.42,3910.92,1781.86
+2025-03-03,West,Electronics,Headphones,8,239.97,1919.76,1255.8
+2025-03-03,South,Electronics,Smartphone,6,189.07,1134.42,530.36
+2025-03-03,West,Books,Biography,34,108.22,3679.48,2385.26
+2025-03-03,West,Books,Biography,4,100.67,402.68,278.46
+2025-03-04,West,Sports,Running Shoes,22,47.53,1045.66,487.84
+2025-03-04,South,Books,Biography,4,61.36,245.44,111.9
+2025-03-07,South,Clothing,Shoes,27,23.07,622.89,344.93
+2025-03-07,North,Home & Kitchen,Lamp,7,98.01,686.07,367.4
+2025-03-11,West,Home & Kitchen,Blender,8,178.63,1429.04,678.25
+2025-03-12,East,Electronics,Headphones,7,98.39,688.73,384.28
+2025-03-13,North,Sports,Yoga Mat,9,220.92,1988.28,1187.54
+2025-03-13,West,Sports,Running Shoes,7,58.16,407.12,239.86
+2025-03-14,South,Electronics,Smartphone,7,230.85,1615.95,675.99
+2025-03-14,North,Electronics,Laptop,13,197.34,2565.42,1462.56
+2025-03-15,South,Sports,Running Shoes,31,120.09,3722.79,1751.19
+2025-03-15,West,Books,Textbook,11,184.54,2029.94,1278.16
+2025-03-17,South,Home & Kitchen,Blender,34,90.73,3084.82,1318.88
+2025-03-17,South,Clothing,Jeans,15,98.38,1475.7,644.46
+2025-03-18,West,Clothing,Jeans,16,17.97,287.52,172.83
+2025-03-19,South,Electronics,Headphones,12,137.3,1647.6,926.31
+2025-03-19,East,Clothing,Jeans,4,193.22,772.88,333.03
+2025-03-20,West,Sports,Dumbbells,12,136.44,1637.28,974.65
+2025-03-20,West,Home & Kitchen,Vacuum,8,115.91,927.28,447.03
+2025-03-21,West,Sports,Yoga Mat,9,249.2,2242.8,1444.79
+2025-03-22,South,Books,Textbook,8,227.38,1819.04,1039.39
+2025-03-23,North,Electronics,Smartphone,28,36.32,1016.96,650.77
+2025-03-23,South,Clothing,Jacket,8,249.11,1992.88,1379.95
+2025-03-23,West,Home & Kitchen,Blender,19,239.41,4548.79,2001.21
+2025-03-23,South,Sports,Yoga Mat,12,133.77,1605.24,677.75
+2025-03-24,North,Books,Biography,20,229.9,4598.0,2910.02
+2025-03-25,North,Electronics,Tablet,20,28.65,573.0,400.56
+2025-03-25,South,Home & Kitchen,Lamp,13,32.53,422.89,204.41
+2025-03-26,South,Home & Kitchen,Cookware Set,4,181.66,726.64,441.6
+2025-03-27,West,Clothing,Shoes,5,246.79,1233.95,594.04
+2025-03-27,South,Clothing,Jeans,4,81.96,327.84,217.36
+2025-03-28,South,Sports,Dumbbells,10,51.8,518.0,339.97
+2025-03-28,East,Sports,Running Shoes,19,61.72,1172.68,550.37
+2025-03-28,North,Books,Textbook,13,25.24,328.12,132.44
+2025-03-29,South,Home & Kitchen,Cookware Set,13,216.53,2814.89,1357.4
+2025-03-29,North,Sports,Running Shoes,25,12.98,324.5,224.22
+2025-03-30,West,Books,Fiction Novel,13,113.43,1474.59,912.79
+2025-03-30,West,Clothing,Jeans,10,31.64,316.4,191.51
+2025-03-30,West,Home & Kitchen,Cookware Set,16,170.12,2721.92,1124.83
+2025-03-30,West,Sports,Running Shoes,8,218.88,1751.04,1053.79
+2025-03-31,West,Clothing,Shoes,7,246.66,1726.62,1052.29
+2025-04-01,South,Books,Textbook,6,134.6,807.6,492.56
+2025-04-01,South,Sports,Yoga Mat,18,110.26,1984.68,818.89
+2025-04-02,South,Sports,Bicycle,8,26.49,211.92,109.09
+2025-04-02,North,Books,Biography,28,74.36,2082.08,1447.45
+2025-04-03,South,Sports,Dumbbells,7,23.14,161.98,75.02
+2025-04-04,West,Clothing,Jeans,15,139.71,2095.65,964.18
+2025-04-05,East,Home & Kitchen,Lamp,12,68.94,827.28,416.71
+2025-04-05,South,Home & Kitchen,Blender,11,238.54,2623.94,1764.19
+2025-04-05,West,Clothing,Jeans,25,214.23,5355.75,3029.06
+2025-04-05,South,Clothing,T-Shirt,10,173.29,1732.9,730.17
+2025-04-07,North,Electronics,Tablet,8,24.54,196.32,124.69
+2025-04-08,East,Books,Textbook,5,15.55,77.75,37.22
+2025-04-08,South,Home & Kitchen,Vacuum,6,151.0,906.0,546.56
+2025-04-09,West,Electronics,Laptop,10,241.2,2412.0,1582.04
+2025-04-09,East,Sports,Running Shoes,6,142.36,854.16,477.39
+2025-04-10,North,Books,Fiction Novel,7,186.74,1307.18,646.65
+2025-04-10,East,Clothing,Shoes,4,218.48,873.92,541.09
+2025-04-10,West,Sports,Dumbbells,29,197.29,5721.41,2502.06
+2025-04-11,South,Sports,Bicycle,5,182.74,913.7,608.4
+2025-04-11,East,Electronics,Laptop,32,77.91,2493.12,1294.8
+2025-04-11,South,Sports,Dumbbells,26,67.13,1745.38,959.04
+2025-04-11,North,Books,Textbook,15,20.51,307.65,172.1
+2025-04-12,North,Electronics,Smartphone,4,97.37,389.48,264.8
+2025-04-13,West,Books,Biography,16,45.75,732.0,305.56
+2025-04-14,West,Home & Kitchen,Lamp,13,46.92,609.96,344.4
+2025-04-15,West,Sports,Dumbbells,7,83.79,586.53,384.1
+2025-04-16,East,Books,Fiction Novel,2,235.58,471.16,190.7
+2025-04-17,North,Electronics,Tablet,17,198.55,3375.35,1810.21
+2025-04-17,North,Books,Textbook,21,149.66,3142.86,2075.8
+2025-04-17,North,Sports,Dumbbells,8,13.3,106.4,52.17
+2025-04-18,East,Books,Textbook,11,21.82,240.02,134.26
+2025-04-18,East,Sports,Bicycle,5,241.53,1207.65,573.96
+2025-04-19,West,Books,Textbook,7,181.86,1273.02,873.56
+2025-04-19,South,Sports,Bicycle,14,144.6,2024.4,1039.8
+2025-04-19,East,Electronics,Headphones,7,222.02,1554.14,782.41
+2025-04-20,South,Electronics,Headphones,6,226.66,1359.96,575.66
+2025-04-20,West,Books,Textbook,2,96.94,193.88,81.52
+2025-04-22,East,Electronics,Tablet,6,170.15,1020.9,551.8
+2025-04-22,North,Home & Kitchen,Lamp,23,159.19,3661.37,1833.47
+2025-04-23,North,Electronics,Tablet,11,155.51,1710.61,942.21
+2025-04-23,East,Electronics,Headphones,8,23.14,185.12,118.55
+2025-04-23,West,Books,Biography,5,70.54,352.7,198.64
+2025-04-24,South,Sports,Dumbbells,6,171.59,1029.54,565.03
+2025-04-24,East,Electronics,Tablet,8,166.34,1330.72,593.01
+2025-04-25,South,Home & Kitchen,Vacuum,12,155.97,1871.64,1129.63
+2025-04-26,East,Clothing,Jacket,9,148.75,1338.75,710.86
+2025-04-26,West,Home & Kitchen,Blender,17,246.37,4188.29,2645.34
+2025-04-27,South,Home & Kitchen,Vacuum,12,198.59,2383.08,1132.68
+2025-04-27,South,Books,Biography,26,50.44,1311.44,884.33
+2025-04-27,South,Home & Kitchen,Lamp,9,102.98,926.82,504.17
+2025-04-29,North,Electronics,Headphones,5,163.36,816.8,475.48
+2025-04-29,West,Electronics,Headphones,28,246.92,6913.76,3077.49
+2025-05-01,West,Home & Kitchen,Vacuum,4,24.54,98.16,47.02
+2025-05-02,North,Books,Cookbook,8,248.76,1990.08,1121.64
+2025-05-02,South,Sports,Running Shoes,18,207.03,3726.54,2449.34
+2025-05-02,West,Sports,Running Shoes,15,114.04,1710.6,1145.72
+2025-05-04,West,Home & Kitchen,Cookware Set,13,223.47,2905.11,1664.82
+2025-05-05,West,Home & Kitchen,Blender,22,195.79,4307.38,2246.7
+2025-05-07,West,Clothing,Shoes,8,16.88,135.04,64.24
+2025-05-07,West,Clothing,T-Shirt,8,109.39,875.12,547.26
+2025-05-08,East,Clothing,Shoes,9,231.78,2086.02,1383.45
+2025-05-09,West,Sports,Running Shoes,29,187.69,5443.01,2302.34
+2025-05-09,South,Clothing,T-Shirt,18,66.03,1188.54,508.89
+2025-05-09,East,Books,Biography,14,249.29,3490.06,2421.87
+2025-05-10,East,Sports,Dumbbells,10,218.07,2180.7,1502.44
+2025-05-11,West,Electronics,Tablet,17,234.42,3985.14,2532.96
+2025-05-11,West,Clothing,Jacket,8,70.36,562.88,303.27
+2025-05-11,North,Books,Cookbook,16,69.97,1119.52,461.39
+2025-05-11,North,Clothing,Shoes,14,146.25,2047.5,906.84
+2025-05-12,East,Electronics,Headphones,8,112.05,896.4,582.02
+2025-05-13,East,Electronics,Smartphone,19,45.8,870.2,514.1
+2025-05-13,North,Sports,Dumbbells,20,39.16,783.2,390.84
+2025-05-13,West,Books,Textbook,8,79.76,638.08,322.17
+2025-05-14,East,Home & Kitchen,Lamp,2,48.35,96.7,64.17
+2025-05-16,West,Home & Kitchen,Vacuum,19,25.92,492.48,249.95
+2025-05-17,East,Sports,Bicycle,12,121.97,1463.64,876.1
+2025-05-17,South,Books,Fiction Novel,9,89.7,807.3,551.28
+2025-05-17,East,Electronics,Headphones,14,190.37,2665.18,1228.91
+2025-05-18,South,Sports,Yoga Mat,3,194.15,582.45,342.13
+2025-05-19,North,Electronics,Smartphone,17,198.92,3381.64,2257.45
+2025-05-19,East,Sports,Yoga Mat,27,20.54,554.58,277.83
+2025-05-19,West,Clothing,Jeans,16,180.89,2894.24,1816.72
+2025-05-19,South,Clothing,Jacket,14,161.2,2256.8,1220.44
+2025-05-21,East,Electronics,Headphones,8,241.31,1930.48,823.9
+2025-05-21,West,Clothing,T-Shirt,24,183.72,4409.28,2548.07
+2025-05-21,East,Sports,Dumbbells,17,12.28,208.76,121.24
+2025-05-22,West,Electronics,Smartphone,7,234.74,1643.18,930.27
+2025-05-22,South,Sports,Dumbbells,15,210.83,3162.45,2026.63
+2025-05-22,North,Books,Cookbook,7,82.71,578.97,396.08
+2025-05-23,South,Sports,Yoga Mat,11,138.62,1524.82,897.18
+2025-05-23,North,Sports,Dumbbells,25,116.58,2914.5,1373.5
+2025-05-23,West,Clothing,Jeans,29,45.52,1320.08,916.86
+2025-05-23,East,Electronics,Laptop,6,229.49,1376.94,946.8
+2025-05-24,North,Sports,Yoga Mat,27,210.34,5679.18,3671.12
+2025-05-24,South,Electronics,Tablet,4,67.99,271.96,165.71
+2025-05-24,North,Books,Biography,20,236.98,4739.6,3006.75
+2025-05-25,North,Electronics,Laptop,12,173.7,2084.4,935.45
+2025-05-25,South,Electronics,Tablet,5,200.51,1002.55,677.33
+2025-05-25,West,Home & Kitchen,Lamp,6,27.57,165.42,87.42
+2025-05-26,East,Sports,Dumbbells,33,186.32,6148.56,4050.91
+2025-05-27,East,Home & Kitchen,Blender,5,93.54,467.7,251.41
+2025-05-28,North,Sports,Dumbbells,5,95.23,476.15,286.35
+2025-05-28,West,Electronics,Tablet,7,26.65,186.55,93.67
+2025-05-29,East,Sports,Dumbbells,16,42.8,684.8,362.28
+2025-05-29,West,Clothing,Shoes,10,129.97,1299.7,889.98
+2025-05-29,North,Books,Cookbook,20,184.29,3685.8,2332.87
+2025-05-29,West,Electronics,Tablet,9,18.41,165.69,99.42
+2025-05-30,South,Clothing,Jeans,7,17.4,121.8,59.8
+2025-05-31,West,Books,Textbook,15,56.85,852.75,513.38
+2025-05-31,East,Home & Kitchen,Blender,8,119.27,954.16,398.31
+2025-06-02,North,Electronics,Smartphone,18,159.07,2863.26,1245.72
+2025-06-03,South,Books,Biography,14,138.87,1944.18,1191.92
+2025-06-03,South,Sports,Running Shoes,14,47.12,659.68,358.25
+2025-06-04,South,Clothing,Jeans,12,176.68,2120.16,1294.88
+2025-06-04,South,Home & Kitchen,Blender,10,192.16,1921.6,982.93
+2025-06-05,West,Electronics,Tablet,11,238.63,2624.93,1461.46
+2025-06-05,North,Books,Textbook,7,192.02,1344.14,744.49
+2025-06-07,South,Books,Biography,3,160.74,482.22,307.87
+2025-06-07,West,Clothing,Jeans,2,42.19,84.38,39.12
+2025-06-08,West,Home & Kitchen,Blender,12,113.12,1357.44,724.78
+2025-06-09,East,Sports,Running Shoes,18,146.75,2641.5,1158.43
+2025-06-09,West,Electronics,Tablet,13,68.93,896.09,492.11
+2025-06-09,East,Clothing,T-Shirt,24,247.04,5928.96,2614.27
+2025-06-10,South,Books,Textbook,16,29.5,472.0,285.62
+2025-06-12,South,Books,Biography,13,101.08,1314.04,706.61
+2025-06-13,East,Home & Kitchen,Lamp,16,48.22,771.52,358.79
+2025-06-14,North,Home & Kitchen,Vacuum,17,150.37,2556.29,1546.29
+2025-06-18,West,Home & Kitchen,Lamp,20,200.0,4000.0,2788.66
+2025-06-19,West,Sports,Running Shoes,25,118.37,2959.25,1880.76
+2025-06-19,North,Electronics,Laptop,7,76.1,532.7,253.46
+2025-06-22,West,Sports,Yoga Mat,6,72.04,432.24,258.73
+2025-06-22,North,Sports,Dumbbells,23,191.19,4397.37,1820.81
+2025-06-25,West,Sports,Dumbbells,22,174.56,3840.32,1698.06
+2025-06-25,East,Books,Cookbook,15,229.0,3435.0,1900.94
+2025-06-25,West,Clothing,Jacket,20,85.22,1704.4,1105.6
+2025-06-26,North,Books,Cookbook,8,19.98,159.84,103.9
+2025-06-27,East,Home & Kitchen,Blender,4,57.31,229.24,127.69
+2025-06-28,East,Books,Textbook,14,55.38,775.32,326.26
+2025-06-28,West,Books,Cookbook,13,153.94,2001.22,1172.11
+2025-06-30,West,Sports,Dumbbells,22,36.39,800.58,350.3
+2025-06-30,East,Clothing,Shoes,15,226.34,3395.1,2251.65
+2025-06-30,South,Books,Fiction Novel,10,164.35,1643.5,903.6
+2025-06-30,West,Clothing,Jacket,16,222.07,3553.12,2375.86
+2025-07-01,South,Electronics,Tablet,6,120.3,721.8,492.93
+2025-07-01,North,Clothing,Jacket,12,186.09,2233.08,1461.41
+2025-07-01,West,Books,Biography,23,72.68,1671.64,778.89
+2025-07-01,South,Sports,Running Shoes,27,189.83,5125.41,3060.31
+2025-07-02,East,Sports,Bicycle,14,85.14,1191.96,700.6
+2025-07-02,South,Sports,Dumbbells,40,154.59,6183.6,4177.77
+2025-07-03,East,Sports,Dumbbells,2,225.76,451.52,183.56
+2025-07-03,East,Sports,Dumbbells,16,202.44,3239.04,2198.56
+2025-07-05,East,Clothing,T-Shirt,25,9.06,226.5,101.94
+2025-07-06,East,Sports,Dumbbells,4,118.48,473.92,220.62
+2025-07-07,West,Electronics,Smartphone,15,177.41,2661.15,1147.81
+2025-07-07,North,Sports,Bicycle,36,39.94,1437.84,796.5
+2025-07-07,North,Books,Textbook,5,239.14,1195.7,665.73
+2025-07-07,North,Electronics,Headphones,6,136.18,817.08,386.13
+2025-07-07,East,Home & Kitchen,Lamp,14,189.05,2646.7,1504.32
+2025-07-07,West,Home & Kitchen,Blender,12,44.06,528.72,321.79
+2025-07-08,East,Clothing,Shoes,12,163.96,1967.52,1270.9
+2025-07-08,South,Home & Kitchen,Vacuum,20,34.64,692.8,469.38
+2025-07-09,South,Clothing,Shoes,25,52.62,1315.5,561.85
+2025-07-10,South,Clothing,T-Shirt,29,26.5,768.5,513.95
+2025-07-10,East,Sports,Bicycle,20,206.43,4128.6,1934.61
+2025-07-10,North,Books,Textbook,17,84.7,1439.9,649.18
+2025-07-11,North,Electronics,Laptop,13,113.9,1480.7,705.41
+2025-07-12,North,Home & Kitchen,Lamp,15,103.97,1559.55,685.44
+2025-07-12,South,Clothing,Shoes,14,218.91,3064.74,2120.94
+2025-07-13,West,Electronics,Tablet,9,174.76,1572.84,1017.6
+2025-07-14,East,Sports,Running Shoes,19,107.08,2034.52,1150.75
+2025-07-15,North,Electronics,Tablet,13,165.51,2151.63,1204.67
+2025-07-17,South,Electronics,Headphones,16,236.86,3789.76,2482.26
+2025-07-17,East,Clothing,Jeans,30,232.6,6978.0,4559.83
+2025-07-17,East,Sports,Bicycle,8,237.98,1903.84,877.44
+2025-07-19,North,Electronics,Tablet,18,221.56,3988.08,1721.69
+2025-07-20,West,Sports,Yoga Mat,9,183.85,1654.65,813.14
+2025-07-20,West,Electronics,Laptop,11,174.59,1920.49,1018.72
+2025-07-20,South,Electronics,Headphones,2,124.82,249.64,158.08
+2025-07-21,West,Clothing,Shoes,14,213.01,2982.14,1667.99
+2025-07-22,West,Clothing,Jacket,14,57.63,806.82,557.03
+2025-07-22,North,Clothing,Jacket,10,152.5,1525.0,882.12
+2025-07-25,West,Home & Kitchen,Cookware Set,10,29.06,290.6,164.78
+2025-07-25,West,Clothing,Shoes,6,241.56,1449.36,581.89
+2025-07-26,East,Books,Cookbook,9,103.82,934.38,561.37
+2025-07-26,East,Clothing,Jeans,4,123.04,492.16,280.03
+2025-07-26,West,Sports,Dumbbells,16,97.14,1554.24,823.29
+2025-07-27,West,Electronics,Laptop,5,94.72,473.6,319.14
+2025-07-27,West,Clothing,Jeans,15,163.75,2456.25,1370.39
+2025-07-28,East,Books,Biography,23,55.18,1269.14,846.67
+2025-07-28,West,Clothing,Shoes,9,215.63,1940.67,1201.95
+2025-07-29,South,Clothing,Jeans,8,115.82,926.56,428.77
+2025-07-29,West,Electronics,Smartphone,18,235.24,4234.32,2268.94
+2025-07-30,East,Home & Kitchen,Lamp,6,208.99,1253.94,527.42
+2025-07-31,East,Home & Kitchen,Cookware Set,16,213.32,3413.12,1797.99
+2025-08-02,North,Clothing,T-Shirt,3,154.19,462.57,310.95
+2025-08-02,North,Clothing,Jacket,9,123.08,1107.72,623.54
+2025-08-02,North,Books,Fiction Novel,8,173.08,1384.64,948.44
+2025-08-03,East,Home & Kitchen,Blender,16,223.17,3570.72,2048.32
+2025-08-04,North,Clothing,Jacket,10,153.05,1530.5,888.68
+2025-08-04,South,Sports,Running Shoes,15,184.38,2765.7,1185.43
+2025-08-05,North,Books,Fiction Novel,9,110.48,994.32,567.32
+2025-08-05,South,Books,Fiction Novel,4,90.92,363.68,203.54
+2025-08-08,South,Electronics,Smartphone,9,112.36,1011.24,509.92
+2025-08-09,East,Home & Kitchen,Vacuum,5,97.44,487.2,262.73
+2025-08-10,North,Clothing,Jeans,11,222.58,2448.38,1170.98
+2025-08-10,North,Books,Cookbook,12,80.83,969.96,594.05
+2025-08-10,South,Home & Kitchen,Lamp,22,105.26,2315.72,1033.06
+2025-08-10,North,Books,Biography,9,63.37,570.33,241.3
+2025-08-10,East,Electronics,Laptop,12,14.97,179.64,112.55
+2025-08-11,North,Electronics,Headphones,15,170.86,2562.9,1236.89
+2025-08-11,West,Electronics,Headphones,22,125.22,2754.84,1648.07
+2025-08-12,North,Home & Kitchen,Blender,6,10.2,61.2,39.51
+2025-08-13,North,Electronics,Smartphone,22,9.68,212.96,117.81
+2025-08-13,West,Clothing,Jacket,15,172.24,2583.6,1313.96
+2025-08-13,North,Electronics,Headphones,9,22.51,202.59,89.0
+2025-08-14,East,Clothing,Jacket,13,98.99,1286.87,727.12
+2025-08-14,South,Home & Kitchen,Vacuum,10,210.06,2100.6,1454.47
+2025-08-14,North,Sports,Bicycle,19,110.9,2107.1,857.04
+2025-08-15,North,Home & Kitchen,Lamp,9,217.84,1960.56,1114.7
+2025-08-15,South,Books,Textbook,3,16.44,49.32,32.97
+2025-08-15,West,Home & Kitchen,Blender,38,194.56,7393.28,3193.75
+2025-08-15,South,Books,Cookbook,26,157.94,4106.44,2080.52
+2025-08-16,East,Sports,Bicycle,7,228.41,1598.87,902.12
+2025-08-16,East,Home & Kitchen,Blender,22,78.46,1726.12,797.69
+2025-08-17,North,Electronics,Laptop,7,76.99,538.93,243.6
+2025-08-17,South,Home & Kitchen,Blender,9,63.62,572.58,323.97
+2025-08-17,North,Books,Cookbook,8,199.26,1594.08,916.03
+2025-08-19,West,Electronics,Laptop,17,197.25,3353.25,2054.28
+2025-08-20,East,Books,Biography,14,207.75,2908.5,1900.59
+2025-08-21,South,Books,Cookbook,3,186.84,560.52,261.75
+2025-08-22,East,Clothing,Jeans,14,118.96,1665.44,810.69
+2025-08-23,West,Electronics,Laptop,11,199.94,2199.34,1443.06
+2025-08-23,North,Books,Biography,7,37.77,264.39,150.07
+2025-08-23,North,Books,Fiction Novel,5,39.36,196.8,118.64
+2025-08-24,West,Sports,Yoga Mat,15,126.97,1904.55,798.51
+2025-08-24,West,Home & Kitchen,Lamp,13,18.45,239.85,107.8
+2025-08-25,East,Clothing,Jeans,7,183.29,1283.03,800.26
+2025-08-25,South,Electronics,Laptop,18,21.44,385.92,220.18
+2025-08-25,West,Electronics,Headphones,7,168.14,1176.98,683.51
+2025-08-25,South,Books,Fiction Novel,7,151.95,1063.65,661.23
+2025-08-27,West,Home & Kitchen,Lamp,18,73.98,1331.64,697.87
+2025-08-27,West,Books,Biography,10,114.27,1142.7,747.43
+2025-08-30,West,Electronics,Headphones,11,221.57,2437.27,1035.24
+2025-08-30,North,Home & Kitchen,Blender,19,106.64,2026.16,1313.47
+2025-09-01,North,Clothing,Jacket,11,230.27,2532.97,1459.3
+2025-09-02,West,Home & Kitchen,Lamp,14,123.09,1723.26,900.1
+2025-09-03,North,Home & Kitchen,Vacuum,13,220.26,2863.38,1956.3
+2025-09-03,North,Electronics,Headphones,7,61.81,432.67,240.46
+2025-09-04,West,Home & Kitchen,Lamp,13,184.23,2394.99,1222.25
+2025-09-04,East,Sports,Yoga Mat,9,156.58,1409.22,670.59
+2025-09-05,South,Sports,Dumbbells,6,20.22,121.32,71.37
+2025-09-05,West,Books,Fiction Novel,19,150.88,2866.72,1199.43
+2025-09-05,East,Sports,Running Shoes,18,234.71,4224.78,1756.15
+2025-09-07,East,Clothing,Shoes,14,25.08,351.12,208.12
+2025-09-07,South,Books,Textbook,16,202.33,3237.28,1797.99
+2025-09-08,North,Books,Fiction Novel,15,89.22,1338.3,928.19
+2025-09-08,East,Books,Fiction Novel,16,10.3,164.8,68.52
+2025-09-10,North,Electronics,Smartphone,20,95.22,1904.4,1209.53
+2025-09-10,South,Books,Textbook,26,206.89,5379.14,3291.35
+2025-09-12,North,Electronics,Smartphone,22,222.77,4900.94,2778.91
+2025-09-13,East,Books,Cookbook,9,217.25,1955.25,924.92
+2025-09-13,East,Books,Biography,18,232.36,4182.48,1805.23
+2025-09-14,North,Books,Fiction Novel,19,111.81,2124.39,977.9
+2025-09-14,South,Sports,Dumbbells,6,59.57,357.42,146.31
+2025-09-15,South,Books,Fiction Novel,11,134.03,1474.33,862.41
+2025-09-15,North,Sports,Yoga Mat,10,59.57,595.7,406.1
+2025-09-16,West,Books,Fiction Novel,12,60.35,724.2,402.28
+2025-09-17,North,Sports,Dumbbells,23,169.6,3900.8,2540.24
+2025-09-17,South,Books,Biography,9,116.84,1051.56,545.28
+2025-09-17,South,Home & Kitchen,Lamp,8,187.01,1496.08,741.91
+2025-09-21,North,Home & Kitchen,Lamp,42,225.18,9457.56,5277.07
+2025-09-21,South,Electronics,Tablet,17,42.57,723.69,453.05
+2025-09-21,East,Home & Kitchen,Cookware Set,5,110.89,554.45,256.37
+2025-09-21,North,Clothing,Jeans,8,160.2,1281.6,850.01
+2025-09-21,South,Home & Kitchen,Lamp,11,240.96,2650.56,1811.19
+2025-09-22,East,Books,Cookbook,4,103.44,413.76,233.7
+2025-09-22,West,Electronics,Tablet,10,207.54,2075.4,876.38
+2025-09-22,East,Sports,Dumbbells,9,124.77,1122.93,615.26
+2025-09-22,East,Home & Kitchen,Cookware Set,6,213.88,1283.28,800.5
+2025-09-23,South,Electronics,Smartphone,6,242.39,1454.34,845.1
+2025-09-23,North,Electronics,Tablet,18,83.72,1506.96,725.34
+2025-09-24,South,Books,Biography,8,81.39,651.12,280.19
+2025-09-24,South,Home & Kitchen,Lamp,9,58.9,530.1,267.07
+2025-09-25,North,Books,Biography,8,32.96,263.68,176.87
+2025-09-27,East,Sports,Yoga Mat,13,241.59,3140.67,1828.22
+2025-09-27,South,Books,Textbook,6,114.99,689.94,345.19
+2025-09-28,East,Home & Kitchen,Blender,8,164.76,1318.08,533.36
+2025-09-29,West,Sports,Running Shoes,25,75.13,1878.25,857.3
+2025-09-30,South,Home & Kitchen,Lamp,11,26.62,292.82,178.29
+2025-09-30,West,Clothing,Shoes,6,227.84,1367.04,738.78
+2025-10-02,South,Books,Textbook,14,76.94,1077.16,530.16
+2025-10-04,West,Clothing,Jacket,17,38.55,655.35,391.83
+2025-10-05,South,Home & Kitchen,Lamp,6,196.89,1181.34,580.14
+2025-10-05,West,Books,Fiction Novel,39,67.75,2642.25,1721.6
+2025-10-06,West,Electronics,Laptop,9,212.18,1909.62,909.35
+2025-10-07,West,Home & Kitchen,Lamp,15,27.22,408.3,173.81
+2025-10-08,South,Clothing,Jacket,6,247.59,1485.54,656.65
+2025-10-08,South,Electronics,Laptop,9,128.65,1157.85,596.91
+2025-10-08,South,Sports,Dumbbells,8,172.49,1379.92,575.43
+2025-10-08,North,Home & Kitchen,Cookware Set,40,214.84,8593.6,3863.6
+2025-10-08,West,Sports,Dumbbells,11,52.9,581.9,384.4
+2025-10-09,North,Home & Kitchen,Vacuum,17,238.25,4050.25,2563.59
+2025-10-09,North,Books,Biography,6,79.9,479.4,273.22
+2025-10-09,West,Clothing,Jacket,15,9.66,144.9,67.2
+2025-10-11,West,Books,Cookbook,4,185.02,740.08,508.76
+2025-10-12,North,Home & Kitchen,Vacuum,2,15.49,30.98,21.41
+2025-10-12,West,Sports,Bicycle,14,13.35,186.9,92.9
+2025-10-12,West,Electronics,Smartphone,5,175.87,879.35,409.98
+2025-10-12,North,Books,Fiction Novel,11,144.69,1591.59,668.01
+2025-10-13,East,Home & Kitchen,Vacuum,9,92.28,830.52,460.27
+2025-10-13,East,Books,Textbook,24,171.2,4108.8,2583.89
+2025-10-13,West,Sports,Dumbbells,6,31.4,188.4,100.81
+2025-10-13,North,Sports,Bicycle,4,75.95,303.8,123.74
+2025-10-13,South,Books,Textbook,8,116.98,935.84,584.57
+2025-10-13,South,Clothing,Jeans,7,207.52,1452.64,644.87
+2025-10-14,North,Books,Cookbook,12,150.52,1806.24,1129.81
+2025-10-14,East,Clothing,Jacket,11,88.08,968.88,518.0
+2025-10-14,South,Clothing,Shoes,7,196.91,1378.37,792.74
+2025-10-15,South,Clothing,Jacket,35,146.68,5133.8,2554.39
+2025-10-15,South,Electronics,Headphones,11,112.93,1242.23,531.41
+2025-10-16,West,Books,Textbook,9,172.96,1556.64,700.71
+2025-10-16,West,Home & Kitchen,Lamp,19,57.5,1092.5,671.03
+2025-10-16,North,Books,Fiction Novel,14,179.3,2510.2,1413.4
+2025-10-17,South,Clothing,Jacket,8,179.09,1432.72,600.03
+2025-10-18,South,Electronics,Tablet,14,157.88,2210.32,1185.44
+2025-10-18,West,Clothing,Jacket,7,169.71,1187.97,695.97
+2025-10-19,North,Books,Cookbook,10,218.71,2187.1,929.64
+2025-10-20,West,Clothing,Shoes,9,110.54,994.86,597.18
+2025-10-20,North,Clothing,Shoes,12,151.77,1821.24,1112.4
+2025-10-20,North,Electronics,Laptop,9,111.52,1003.68,517.19
+2025-10-21,South,Sports,Yoga Mat,24,13.58,325.92,181.68
+2025-10-22,East,Books,Biography,6,79.94,479.64,205.1
+2025-10-22,West,Electronics,Tablet,39,46.93,1830.27,1038.52
+2025-10-22,West,Home & Kitchen,Blender,15,226.6,3399.0,2267.01
+2025-10-23,South,Home & Kitchen,Vacuum,7,86.49,605.43,365.04
+2025-10-24,West,Books,Fiction Novel,20,225.06,4501.2,2502.92
+2025-10-25,South,Books,Biography,6,199.04,1194.24,626.82
+2025-10-27,North,Electronics,Laptop,11,172.34,1895.74,1207.12
+2025-10-27,South,Books,Cookbook,9,130.12,1171.08,509.64
+2025-10-28,West,Electronics,Laptop,15,211.23,3168.45,1446.59
+2025-10-29,North,Books,Textbook,12,91.24,1094.88,678.72
+2025-10-29,South,Sports,Bicycle,12,207.02,2484.24,1314.81
+2025-10-30,East,Electronics,Tablet,6,128.07,768.42,348.46
+2025-10-30,South,Books,Biography,8,226.67,1813.36,851.97
+2025-10-30,West,Home & Kitchen,Lamp,22,162.21,3568.62,2477.24
+2025-10-31,North,Home & Kitchen,Cookware Set,22,210.58,4632.76,2714.14
+2025-10-31,West,Home & Kitchen,Blender,14,161.99,2267.86,1077.55
+2025-11-02,South,Books,Fiction Novel,5,73.69,368.45,161.24
+2025-11-02,West,Electronics,Headphones,11,187.3,2060.3,1019.6
+2025-11-03,South,Sports,Yoga Mat,23,65.46,1505.58,833.65
+2025-11-05,West,Home & Kitchen,Cookware Set,20,12.32,246.4,157.46
+2025-11-05,North,Clothing,Shoes,19,154.1,2927.9,1271.53
+2025-11-06,East,Books,Fiction Novel,7,12.37,86.59,47.47
+2025-11-07,East,Clothing,T-Shirt,7,25.06,175.42,79.94
+2025-11-07,South,Sports,Yoga Mat,21,189.48,3979.08,2681.7
+2025-11-07,North,Home & Kitchen,Vacuum,8,176.66,1413.28,988.13
+2025-11-08,North,Books,Cookbook,3,231.76,695.28,469.82
+2025-11-09,West,Books,Textbook,15,177.88,2668.2,1704.28
+2025-11-09,East,Electronics,Laptop,2,101.12,202.24,110.59
+2025-11-09,East,Clothing,T-Shirt,5,146.98,734.9,441.06
+2025-11-09,South,Sports,Running Shoes,7,168.45,1179.15,665.65
+2025-11-10,West,Books,Fiction Novel,9,209.9,1889.1,1112.28
+2025-11-12,West,Sports,Dumbbells,4,215.44,861.76,578.97
+2025-11-14,South,Electronics,Smartphone,8,100.31,802.48,557.41
+2025-11-14,East,Books,Biography,10,77.34,773.4,495.59
+2025-11-14,North,Sports,Yoga Mat,10,73.75,737.5,383.12
+2025-11-18,North,Books,Cookbook,11,249.32,2742.52,1556.98
+2025-11-19,South,Home & Kitchen,Vacuum,11,91.69,1008.59,606.49
+2025-11-20,East,Electronics,Headphones,7,146.37,1024.59,568.89
+2025-11-20,East,Sports,Yoga Mat,13,193.8,2519.4,1073.74
+2025-11-20,South,Books,Cookbook,21,192.47,4041.87,2584.15
+2025-11-20,West,Home & Kitchen,Lamp,26,18.14,471.64,247.97
+2025-11-20,South,Home & Kitchen,Blender,6,19.53,117.18,72.42
+2025-11-21,South,Home & Kitchen,Vacuum,11,15.49,170.39,87.99
+2025-11-22,North,Electronics,Headphones,2,57.27,114.54,46.16
+2025-11-22,East,Clothing,T-Shirt,12,90.73,1088.76,642.14
+2025-11-23,South,Books,Fiction Novel,16,139.77,2236.32,1031.7
+2025-11-24,East,Home & Kitchen,Blender,13,188.92,2455.96,1352.78
+2025-11-24,East,Home & Kitchen,Cookware Set,12,82.24,986.88,499.25
+2025-11-25,East,Home & Kitchen,Vacuum,16,219.78,3516.48,2240.55
+2025-11-27,East,Sports,Dumbbells,11,62.54,687.94,315.59
+2025-11-27,East,Sports,Dumbbells,5,153.34,766.7,425.29
+2025-11-27,North,Clothing,Jeans,10,229.02,2290.2,1336.95
+2025-11-27,South,Home & Kitchen,Lamp,4,60.68,242.72,145.27
+2025-11-27,North,Books,Textbook,16,120.73,1931.68,1103.66
+2025-11-28,South,Electronics,Laptop,5,94.94,474.7,243.9
+2025-11-28,East,Books,Fiction Novel,34,50.62,1721.08,798.9
+2025-11-28,South,Sports,Dumbbells,15,115.3,1729.5,1006.79
+2025-11-29,South,Electronics,Smartphone,7,64.06,448.42,306.19
+2025-11-30,North,Home & Kitchen,Blender,8,182.63,1461.04,605.5
+2025-11-30,South,Electronics,Tablet,9,247.34,2226.06,1308.6
+2025-12-01,South,Sports,Dumbbells,14,248.1,3473.4,1685.14
+2025-12-01,West,Clothing,Jacket,19,211.79,4024.01,2537.84
+2025-12-01,North,Home & Kitchen,Lamp,11,131.83,1450.13,652.11
+2025-12-02,North,Home & Kitchen,Lamp,20,52.39,1047.8,687.87
+2025-12-02,East,Books,Textbook,12,55.71,668.52,363.51
+2025-12-02,West,Clothing,T-Shirt,6,23.82,142.92,78.07
+2025-12-02,North,Clothing,Jeans,10,239.96,2399.6,1270.17
+2025-12-03,West,Clothing,Jacket,8,105.84,846.72,473.55
+2025-12-04,East,Clothing,T-Shirt,5,35.42,177.1,92.28
+2025-12-05,North,Home & Kitchen,Blender,5,139.77,698.85,280.75
+2025-12-06,West,Books,Cookbook,16,92.07,1473.12,681.67
+2025-12-06,South,Home & Kitchen,Lamp,18,224.85,4047.3,2005.04
+2025-12-07,South,Clothing,Jacket,9,92.84,835.56,482.1
+2025-12-07,North,Books,Textbook,17,98.58,1675.86,679.15
+2025-12-07,South,Electronics,Headphones,13,16.91,219.83,96.76
+2025-12-07,West,Clothing,Jacket,14,17.71,247.94,165.37
+2025-12-07,East,Electronics,Tablet,13,114.09,1483.17,1036.56
+2025-12-08,North,Sports,Yoga Mat,14,141.58,1982.12,1271.38
+2025-12-10,South,Clothing,Jeans,17,228.41,3882.97,2431.47
+2025-12-10,North,Books,Biography,3,203.86,611.58,388.91
+2025-12-10,West,Sports,Bicycle,10,236.63,2366.3,1278.32
+2025-12-10,North,Electronics,Laptop,28,168.58,4720.24,2140.21
+2025-12-11,South,Home & Kitchen,Vacuum,4,51.91,207.64,115.77
+2025-12-11,North,Sports,Dumbbells,11,103.99,1143.89,538.9
+2025-12-12,South,Sports,Dumbbells,8,63.03,504.24,293.65
+2025-12-12,East,Home & Kitchen,Lamp,8,50.2,401.6,243.88
+2025-12-14,West,Electronics,Smartphone,16,217.47,3479.52,1499.16
+2025-12-14,East,Books,Textbook,12,134.07,1608.84,944.51
+2025-12-14,North,Home & Kitchen,Blender,13,177.61,2308.93,1064.9
+2025-12-15,West,Home & Kitchen,Blender,5,201.49,1007.45,652.36
+2025-12-16,South,Clothing,T-Shirt,28,99.73,2792.44,1883.55
+2025-12-16,North,Clothing,T-Shirt,13,160.16,2082.08,1292.15
+2025-12-17,North,Electronics,Tablet,25,215.27,5381.75,3500.93
+2025-12-17,West,Home & Kitchen,Vacuum,23,237.27,5457.21,2735.16
+2025-12-18,West,Home & Kitchen,Vacuum,10,116.49,1164.9,644.34
+2025-12-18,West,Electronics,Smartphone,11,47.37,521.07,296.76
+2025-12-19,South,Books,Fiction Novel,15,233.48,3502.2,1818.01
+2025-12-19,West,Home & Kitchen,Blender,26,62.85,1634.1,827.67
+2025-12-20,East,Sports,Bicycle,12,185.77,2229.24,1092.65
+2025-12-20,East,Books,Cookbook,17,13.36,227.12,155.24
+2025-12-21,West,Books,Biography,24,227.54,5460.96,3283.24
+2025-12-21,East,Books,Fiction Novel,16,102.52,1640.32,690.24
+2025-12-21,West,Sports,Dumbbells,14,114.9,1608.6,1118.41
+2025-12-22,West,Sports,Yoga Mat,13,147.46,1916.98,1115.71
+2025-12-22,North,Clothing,T-Shirt,7,128.39,898.73,553.67
+2025-12-22,South,Books,Biography,6,70.88,425.28,283.16
+2025-12-23,South,Home & Kitchen,Blender,4,18.74,74.96,49.15
+2025-12-24,North,Home & Kitchen,Cookware Set,15,194.52,2917.8,1541.32
+2025-12-25,West,Sports,Yoga Mat,15,39.63,594.45,395.89
+2025-12-25,West,Books,Fiction Novel,9,77.51,697.59,341.05
+2025-12-26,East,Books,Biography,6,151.94,911.64,533.29
+2025-12-26,West,Electronics,Smartphone,31,132.69,4113.39,2846.19
+2025-12-27,East,Electronics,Smartphone,9,240.85,2167.65,1110.84
+2025-12-28,North,Electronics,Laptop,34,116.29,3953.86,2144.13
+2025-12-28,North,Clothing,T-Shirt,14,204.29,2860.06,1689.68
+2025-12-28,South,Home & Kitchen,Cookware Set,6,167.41,1004.46,551.91
+2025-12-30,East,Books,Biography,4,232.67,930.68,650.47
+2025-12-30,West,Electronics,Laptop,9,206.26,1856.34,1232.51
+2025-12-30,East,Home & Kitchen,Cookware Set,17,128.61,2186.37,1149.33
+2025-12-31,West,Sports,Running Shoes,48,106.97,5134.56,3242.81
